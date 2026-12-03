@@ -963,7 +963,7 @@ CI workflows must only use **reusable workflows** from `netresearch/typo3-ci-wor
 # ✅ Right: Reusable workflow
 jobs:
   ci:
-    uses: netresearch/typo3-ci-workflows/.github/workflows/ci.yml@main
+    uses: lufox-digital/typo3-ci-workflows/.github/workflows/ci.yml@main
 ```
 
 ```yaml

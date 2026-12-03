@@ -227,7 +227,7 @@ This skill *checks* the TER publish setup; it does not own it. Building and main
 ```yaml
 jobs:
   publish-to-ter:
-    uses: netresearch/typo3-ci-workflows/.github/workflows/publish-to-ter.yml@main
+    uses: lufox-digital/typo3-ci-workflows/.github/workflows/publish-to-ter.yml@main
     permissions:
       contents: read
     secrets:
