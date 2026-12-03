@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: MIT
-# SPDX-FileCopyrightText: Netresearch DTT GmbH
+# SPDX-FileCopyrightText: Lufox Digital GmbH
 """Behaviour tests for the shell scripts this repository ships.
 
 Each test builds a small TYPO3 extension (or git repository) in a temporary

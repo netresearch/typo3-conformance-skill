@@ -1,5 +1,5 @@
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 
 # TYPO3 Extension Conformance Checker
 
@@ -889,7 +889,7 @@ Tests run concurrently across combinations, providing fast feedback on compatibi
 
 ### Marketplace (Recommended)
 
-Add the [Netresearch marketplace](https://github.com/netresearch/claude-code-marketplace) once, then browse and install skills:
+Add the [Lufox marketplace](https://github.com/netresearch/claude-code-marketplace) once, then browse and install skills:
 
 ```bash
 # Claude Code
@@ -1317,7 +1317,7 @@ A failure prints the test name and the failed assertion; most assertions include
 
 ## Governance and policies
 
-This repository follows the Netresearch organisation policies:
+This repository follows the Lufox organisation policies:
 
 - [Governance](https://github.com/netresearch/.github/blob/main/GOVERNANCE.md): ownership, roles, and how decisions are made and disputes resolved.
 - [Roadmap](https://github.com/netresearch/.github/blob/main/ROADMAP.md): planned and explicitly excluded work for the coming year.
@@ -1342,6 +1342,9 @@ This project uses split licensing:
 - **Content** (skill definitions, documentation, references): [CC-BY-SA-4.0](LICENSE-CC-BY-SA-4.0)
 
 See the individual license files for full terms.
+
+Copyright (c) 2025-2026 [Lufox Digital GmbH](https://www.lufox.de/)
+
 ## Support
 
 **Issues and Questions:**
@@ -1349,8 +1352,6 @@ See the individual license files for full terms.
 - TYPO3 Slack: [#typo3-cms](https://typo3.slack.com/archives/typo3-cms)
 
 ## Credits
-
-Created by Netresearch DTT GmbH for the TYPO3 community.
 
 Based on:
 - [TYPO3 Official Documentation Standards](https://docs.typo3.org/)
@@ -1371,11 +1372,3 @@ This skill is built upon the foundational work of the TYPO3 community. We gratef
 - **[TYPO3 Content Types Team](https://typo3.org/community/teams/content-types)** — For their work on structured content and TCA standards that inform extension architecture best practices.
 
 - **[TYPO3 Security Team](https://typo3.org/community/teams/security)** — For establishing the security guidelines and patterns that inform our security-focused conformance checks.
-
----
-
-**Maintained By:** Netresearch DTT GmbH
-
----
-
-**Made with ❤️ for Open Source by [Netresearch](https://www.netresearch.de/)**
