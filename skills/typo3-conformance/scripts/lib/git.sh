@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # SPDX-License-Identifier: MIT
-# SPDX-FileCopyrightText: Netresearch DTT GmbH
+# SPDX-FileCopyrightText: Lufox Digital GmbH
 #
 # Git in the checked extension. Its .git/config is input like any other file
 # and can name commands git runs: core.fsmonitor when git refreshes the index
