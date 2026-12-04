@@ -137,7 +137,7 @@ grep "'title' =>" ext_emconf.php && echo "✅ Has title" || echo "❌ Missing ti
 
 **Good Examples:**
 ```php
-'description' => 'Adds image support to CKEditor5 RTE - by Netresearch',
+'description' => 'Adds image support to CKEditor5 RTE - by Lufox',
 'description' => 'Provides advanced content management features for TYPO3 editors',
 'description' => 'Custom form elements for newsletter subscription by Vendor GmbH',
 ```

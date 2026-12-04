@@ -59,7 +59,7 @@ database error in the web form).
 
 **Bad Examples:**
 ```json
-"description": "Adds image support to CKEditor5 RTE - by Netresearch"  // Title "Adds image support to CKEditor5 RTE", description "by Netresearch"
+"description": "Adds image support to CKEditor5 RTE - by Lufox"  // Title "Adds image support to CKEditor5 RTE", description "by Lufox"
 "description": "Extension"  // Too vague
 "description": "Some tools"  // Meaningless
 "description": ""  // Empty

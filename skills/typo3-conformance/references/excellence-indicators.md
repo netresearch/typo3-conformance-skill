@@ -514,7 +514,7 @@ With u = documented share of user features, d = of developer features:
 | large | (u+d)/2 ≥90% → **4** · ≥75% → 3 · ≥60% → 2 · ≥40% → 1 · else 0 |
 
 Thresholds follow the model in
-[typo3-conformance-skill#102](https://github.com/netresearch/typo3-conformance-skill/issues/102),
+[typo3-conformance-skill#102](https://github.com/lufox-digital/typo3-conformance-skill/issues/102),
 which resolves three ambiguities in the typo3-docs prose deliberately:
 focused caps at 3 (developer docs are optional there — never penalized),
 medium triggers at u≥90% rather than 100%, large aggregates as the average
