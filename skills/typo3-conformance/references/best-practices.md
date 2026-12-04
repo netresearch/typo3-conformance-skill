@@ -905,9 +905,9 @@ public function __construct(
 // Configuration/Services.yaml
 ```
 
-## Netresearch CI Integration
+## Lufox CI Integration
 
-Netresearch extensions use the shared `netresearch/typo3-ci-workflows` package to standardize tooling and CI pipelines across all TYPO3 projects.
+Lufox extensions use the shared `netresearch/typo3-ci-workflows` package to standardize tooling and CI pipelines across all TYPO3 projects.
 
 ### Single require-dev Dependency
 
@@ -1578,7 +1578,7 @@ grep -A 2 'push:' .github/workflows/*.yml | grep -v 'branches:'
 - [ ] README.md with clear instructions
 - [ ] LICENSE file present
 - [ ] Branch protection with required conversation resolution enabled
-- [ ] Netresearch CI workflows used (not individual tool packages)
+- [ ] Lufox CI workflows used (not individual tool packages)
 - [ ] TCA l10n_parent uses select/selectSingle (not group)
 - [ ] No `required` inside `eval` (use `'required' => true`; `eval=trim` stays valid)
 - [ ] No prependAtCopy or hideAtCopy in ctrl

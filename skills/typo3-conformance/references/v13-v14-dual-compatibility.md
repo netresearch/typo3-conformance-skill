@@ -4,7 +4,7 @@
 # Dual Version (v13 + v14) Compatibility Patterns
 
 > **Companion to:** `dual-version-compatibility.md` (v12 + v13).
-> **Context:** TYPO3 v14.3 LTS released 2026-04-21. Many Netresearch extensions continue supporting v13 LTS alongside v14 during the v13 → v14 migration window (v13 free-support end ≈ 2027-10-31).
+> **Context:** TYPO3 v14.3 LTS released 2026-04-21. Many Lufox extensions continue supporting v13 LTS alongside v14 during the v13 → v14 migration window (v13 free-support end ≈ 2027-10-31).
 
 ---
 

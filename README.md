@@ -27,12 +27,12 @@ This skill enables systematic evaluation of TYPO3 extensions for conformance to 
 This conformance checker acts as an **orchestrator** that delegates to specialized skills for deep domain analysis:
 
 **🔧 Testing Analysis: typo3-tests**
-- Repository: https://github.com/netresearch/typo3-testing-skill
+- Repository: https://github.com/lufox-digital/typo3-testing-skill
 - Expertise: Deep PHPUnit configuration analysis, test quality patterns, TYPO3 Testing Framework validation
 - Integration: Delegated for Testing Standards category (20 points)
 
 **📚 Documentation Analysis: typo3-docs**
-- Repository: https://github.com/netresearch/typo3-docs-skill
+- Repository: https://github.com/lufox-digital/typo3-docs-skill
 - Expertise: RST validation, TYPO3 documentation standards, rendering validation with Docker
 - Integration: Delegated for Documentation Excellence (bonus category)
 
@@ -889,11 +889,11 @@ Tests run concurrently across combinations, providing fast feedback on compatibi
 
 ### Marketplace (Recommended)
 
-Add the [Lufox marketplace](https://github.com/netresearch/claude-code-marketplace) once, then browse and install skills:
+Add the [Lufox marketplace](https://github.com/lufox-digital/claude-code-marketplace) once, then browse and install skills:
 
 ```bash
 # Claude Code
-/plugin marketplace add netresearch/claude-code-marketplace
+/plugin marketplace add lufox-digital/claude-code-marketplace
 /plugin install typo3-conformance@netresearch-claude-code-marketplace
 ```
 
@@ -903,7 +903,7 @@ Since Claude Code 2.1.157 a plugin directory under your personal skills director
 
 ```bash
 mkdir -p ~/.claude/skills
-git clone https://github.com/netresearch/typo3-conformance-skill.git \
+git clone https://github.com/lufox-digital/typo3-conformance-skill.git \
   ~/.claude/skills/typo3-conformance
 ```
 
@@ -914,19 +914,19 @@ It loads as `typo3-conformance@skills-dir` on the next session. Update with `git
 Install with any [Agent Skills](https://agentskills.io)-compatible agent:
 
 ```bash
-npx skills add https://github.com/netresearch/typo3-conformance-skill --skill typo3-conformance
+npx skills add https://github.com/lufox-digital/typo3-conformance-skill --skill typo3-conformance
 ```
 
 > **Limitation:** `npx skills` installs `SKILL.md`-based skills only. This repo also ships `commands`, which it does not install — use the marketplace or the skills directory for those.
 
 ### Download Release
 
-Download the [latest release](https://github.com/netresearch/typo3-conformance-skill/releases/latest) and extract to your agent's skills directory.
+Download the [latest release](https://github.com/lufox-digital/typo3-conformance-skill/releases/latest) and extract to your agent's skills directory.
 
 ### Git Clone
 
 ```bash
-git clone https://github.com/netresearch/typo3-conformance-skill.git
+git clone https://github.com/lufox-digital/typo3-conformance-skill.git
 ```
 
 ### Composer (PHP Projects)
@@ -935,7 +935,7 @@ git clone https://github.com/netresearch/typo3-conformance-skill.git
 composer require netresearch/typo3-conformance-skill
 ```
 
-Requires [netresearch/composer-agent-skill-plugin](https://github.com/netresearch/composer-agent-skill-plugin).
+Requires [netresearch/composer-agent-skill-plugin](https://github.com/lufox-digital/composer-agent-skill-plugin).
 ## Usage
 
 ### Automated Conformance Checking
@@ -1319,18 +1319,18 @@ A failure prints the test name and the failed assertion; most assertions include
 
 This repository follows the Lufox organisation policies:
 
-- [Governance](https://github.com/netresearch/.github/blob/main/GOVERNANCE.md): ownership, roles, and how decisions are made and disputes resolved.
-- [Roadmap](https://github.com/netresearch/.github/blob/main/ROADMAP.md): planned and explicitly excluded work for the coming year.
-- [Handling of dependency and code analysis findings](https://github.com/netresearch/.github/blob/main/SECURITY.md#handling-of-dependency-and-code-analysis-findings): thresholds, deadlines and the exception process for dependency (SCA) and static analysis (SAST) findings.
-- [Secret management](https://github.com/netresearch/.github/blob/main/SECURITY.md#secret-management): how CI and release credentials are stored, accessed and rotated.
-- [Access roster](https://github.com/netresearch/.github/blob/main/docs/access-roster.md): who holds administrative access to this repository and the organisation.
+- [Governance](https://github.com/lufox-digital/.github/blob/main/GOVERNANCE.md): ownership, roles, and how decisions are made and disputes resolved.
+- [Roadmap](https://github.com/lufox-digital/.github/blob/main/ROADMAP.md): planned and explicitly excluded work for the coming year.
+- [Handling of dependency and code analysis findings](https://github.com/lufox-digital/.github/blob/main/SECURITY.md#handling-of-dependency-and-code-analysis-findings): thresholds, deadlines and the exception process for dependency (SCA) and static analysis (SAST) findings.
+- [Secret management](https://github.com/lufox-digital/.github/blob/main/SECURITY.md#secret-management): how CI and release credentials are stored, accessed and rotated.
+- [Access roster](https://github.com/lufox-digital/.github/blob/main/docs/access-roster.md): who holds administrative access to this repository and the organisation.
 
 The security assurance case for this skill (threat model, trust boundaries, countermeasures and limits) is in [docs/SECURITY-ASSURANCE.md](docs/SECURITY-ASSURANCE.md).
 
 Checks that run on pull requests in this repository:
 
 - Every pull request: Skill Validation (`lint.yml`: skill structure, manifest and version sync, markdownlint, yamllint, actionlint, JSON syntax, ShellCheck, Ruff, checkpoint schema), Eval Validation (`eval-validate.yml`) and Skill Tests (`tests.yml`: `tests/test_scripts.py`).
-- Pull requests to `main`: `security.yml` with Betterleaks (secret scanning), zizmor (workflow static analysis), dependency review (fails on vulnerabilities of severity high or above), Composer Audit and Opengrep SAST (findings handled under the [organisation's static analysis rule](https://github.com/netresearch/.github/blob/main/SECURITY.md#static-analysis-sast)), and CodeQL (the GitHub Actions workflows and Python); Harness Verification (`harness-verify.yml`) and Template Drift (`check-template-drift.yml`).
+- Pull requests to `main`: `security.yml` with Betterleaks (secret scanning), zizmor (workflow static analysis), dependency review (fails on vulnerabilities of severity high or above), Composer Audit and Opengrep SAST (findings handled under the [organisation's static analysis rule](https://github.com/lufox-digital/.github/blob/main/SECURITY.md#static-analysis-sast)), and CodeQL (the GitHub Actions workflows and Python); Harness Verification (`harness-verify.yml`) and Template Drift (`check-template-drift.yml`).
 - Every pull request: PR Quality Gates (`pr-quality.yml`, which approves pull requests whose author has write, maintain or admin permission and checks nothing else), and from the template workflows Labeler (`labeler.yml`) and the dependency auto-merge job (`auto-merge-deps.yml`, skipped unless a dependency bot opened the pull request).
 - Configured outside the workflows: SonarCloud code analysis, the DCO sign-off check, Copilot code review (a repository ruleset), CodeRabbit review, and GitHub secret scanning with push protection.
 
@@ -1348,7 +1348,7 @@ Copyright (c) 2025-2026 [Lufox Digital GmbH](https://www.lufox.de/)
 ## Support
 
 **Issues and Questions:**
-- GitHub Issues: [Report issues](https://github.com/netresearch/typo3-conformance-skill/issues)
+- GitHub Issues: [Report issues](https://github.com/lufox-digital/typo3-conformance-skill/issues)
 - TYPO3 Slack: [#typo3-cms](https://typo3.slack.com/archives/typo3-cms)
 
 ## Credits

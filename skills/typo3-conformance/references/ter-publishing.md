@@ -219,10 +219,10 @@ This skill *checks* the TER publish setup; it does not own it. Building and main
 
 | Owner | What it provides |
 |-------|------------------|
-| [`netresearch/typo3-ci-workflows`](https://github.com/netresearch/typo3-ci-workflows) | The implementation: reusable workflows `publish-to-ter.yml` (idempotency precheck, bounded post-publish verification, CHANGELOG-first upload comment, `ter:update` metadata sync) and `release-typo3-extension.yml` (build/sign, then TER, Packagist and docs in parallel). |
+| [`netresearch/typo3-ci-workflows`](https://github.com/lufox-digital/typo3-ci-workflows) | The implementation: reusable workflows `publish-to-ter.yml` (idempotency precheck, bounded post-publish verification, CHANGELOG-first upload comment, `ter:update` metadata sync) and `release-typo3-extension.yml` (build/sign, then TER, Packagist and docs in parallel). |
 | `github-release` skill | The procedure: caller templates (`templates/release-typo3.yml`, `templates/ter-publish.yml`), plus `references/typo3-ter-publishing.md` and `references/ter-republish.md` for the version-match rules and the re-publish path. |
 
-**For a Netresearch extension this is settled**: call the reusable workflow. Every unarchived `t3x-*` repository in the org routes TER through it, and none carries a hand-written `ter:publish` step. A caller is short enough to read in one screen:
+**For a Lufox extension this is settled**: call the reusable workflow. Every unarchived `t3x-*` repository in the org routes TER through it, and none carries a hand-written `ter:publish` step. A caller is short enough to read in one screen:
 
 ```yaml
 jobs:
